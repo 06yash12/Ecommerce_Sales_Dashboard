@@ -1,8 +1,8 @@
-<p align="center">
-  
- # Ecommerce Sales Dashboard - Performance Insights Report
+<div align="center">
 
-</p>
+  # Ecommerce Sales Dashboard - Insights Report
+  
+</div>
 
 ![ECOMMERCE SALES_page-0001](https://github.com/user-attachments/assets/f6e7952e-dcd3-4a4f-a33a-865b51ca8fb7)
 
@@ -13,6 +13,12 @@
 This report summarizes sales performance across four quarters, focusing on revenue, profit, quantity sold, customer behavior, payment preferences, category contribution, and regional performance. The analysis supports data-driven decisions by highlighting trends, risks, and recovery patterns observed throughout the year.
 
 ---
+### Dashboard Access
+
+Click below to download and open the dashboard in Power BI Desktop:  **[Ecommerce Sales Dashboard](https://github.com/06yash12/Ecommerce_Sales_Dashboard/raw/main/Ecommerce_Sales_Dashboard.pbix)**
+
+---
+
 
 ## Key Performance Indicators (Overall)
 
